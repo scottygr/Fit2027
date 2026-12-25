@@ -22,4 +22,4 @@ coach=function(){let days=v4Week(),logged=days.filter(d=>s.foods.some(f=>f.date=
 settings=function(){return v4Settings()+`<section><h2>Backup reminder</h2><label><input class="tick" type="checkbox" ${s.profile.backupReminder?'checked':''} onchange="s.profile.backupReminder=this.checked;save()"> Show weekly backup reminder on opening the app</label><p>Backups are downloaded manually; no cloud account required.</p>${btn('Download backup now','backup4()')}</section>`};
 function backup4(){s.lastBackup=localDate(new Date());save();backup()}
 if(s.profile.backupReminder&&(!s.lastBackup||Date.now()-new Date(s.lastBackup).getTime()>7*86400000)){let old=home;home=function(){return `<section><h2>Backup due</h2>${btn('Download backup','backup4();render()')}</section>`+old()}}
-render();
+

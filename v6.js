@@ -21,4 +21,4 @@ progressPage=function(){return `<section><h2>Transformation reports</h2><pre>${e
 function print6(kind){let content=kind==='report'?report6(7)+'\n\n'+report6(30):kind==='meals'?(s.smartWeek||[]).map((x,i)=>`Day ${i+1}: ${x.ids.map(j=>recipes[j]?.[0]).join(', ')}`).join('\n'):'Monday: walk\nTuesday: strength\nWednesday: walk\nThursday: recovery\nFriday: strength\nSaturday: walk\nSunday: rest';let el=document.createElement('pre');el.id='print6';el.textContent='FIT2027\n\n'+(content||'Generate a meal plan first.');document.body.appendChild(el);window.print();el.remove()}
 meals=function(){return `<section><h2>Printable weekly plan</h2>${btn('Print meal plan','print6("meals")','secondary')}</section>`+prev6.meals()};
 const go6=go;go=function(t){stopPace6();go6(t)};
-render();
+

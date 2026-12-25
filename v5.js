@@ -21,4 +21,4 @@ adaptive=function(){let p=v5Adaptive(),a=s.activity.filter(x=>x.guided).slice(-2
 training=function(){return v5Training()+history5()};
 settings=function(){return v5Settings()+`<section><h2>Install & offline</h2><p>iPhone/iPad: Safari → Share → Add to Home Screen. Android: browser menu → Install app. Use the same HTTPS address for upgrades.</p><p id="offline5">${navigator.onLine?'Online':'Offline'} · Core pages are cached after a successful online visit. Food lookup and first-time OCR/decoder loading require internet.</p>${btn('Check offline readiness','offlineCheck5()')}</section>`};
 async function offlineCheck5(){let el=$('offline5');try{let reg=await navigator.serviceWorker.getRegistration();let cache=await caches.open('fit2027-v6');let files=await cache.keys();el.textContent=reg?.active&&files.length>=10?'Core cache present. Test by reopening in airplane mode.':'Core cache not ready. Open over HTTPS and reload online.'}catch{el.textContent='Offline cache unavailable in this browser.'}}
-render();
+

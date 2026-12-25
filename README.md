@@ -1,4 +1,6 @@
-# Fit2027 v1
+# Fit2027 V11.0
+
+See INSTALL-IPHONE.md for the V11 upgrade and fresh installation. Older release notes are retained below for reference.
 
 A dependency-free fitness PWA. No subscription, account, or paid API. Source files are plain HTML, CSS and JavaScript.
 
@@ -46,3 +48,13 @@ Back up V8 before replacing all hosted files with this release. Keep the same or
 
 ## V10 update
 See INSTALL-IPHONE.md for full deployment instructions. V10 adds onboarding, daily focus, guided plan integration, iPhone safe-area styling and icons, cache diagnostics and storage estimates. Existing V9 data key is retained. All JS syntax checked; Chromium DOM injection smoke test rendered seven pages without page errors. Local HTTP navigation blocked by environment, so service worker, camera, real iPhone and end-to-end tests remain outstanding. No new recipe photos, ingredient entries or exercise animations in V10.
+
+## V11.0 — mobile interface and reliability update
+
+- Rebuilt responsive layout for narrow phone screens, with safe-area spacing, wrapping controls, five bottom navigation tabs, and separate Coach and Settings shortcuts.
+- Redesigned dark/light interface, dashboard, calorie and macro display, and recipe browsing.
+- Fixed the common button renderer so actions containing quotation marks are encoded correctly. Cooking timer has dedicated Start, Pause, Resume and Cancel controls, plus a timer shortcut from recipes. Its deadline remains accurate while navigating in the running app. It does not guarantee alarms while the app is suspended or closed.
+- All 248 existing recipe entries (including variations) now include ingredient quantities and numbered cooking instructions. The quantities scale with the selected servings. The 22 base recipes have individual methods and the remaining 226 variations have ingredient-specific generated methods. Existing nutrition estimates were retained; they have not been fully recalculated against the new quantities. Verify labels, ingredients, portion sizes and cooking doneness.
+- Retains the V10 app features and storage keys. Backup each local profile before upgrading, and replace every hosted file.
+- No new paid dependency, account or subscription. External food lookup, scanner and OCR functionality still depends on free external services and browser support.
+- See TESTING.md for the checks performed and outstanding physical iPhone tests.
